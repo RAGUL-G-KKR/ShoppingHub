@@ -1,0 +1,37 @@
+h2{
+    background-color: gold;
+    text-align: center;
+    -webkit-text-fill-color: red;
+}
+.grid {
+   /* margin-top: 20px;*/
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 20px;
+    row-gap: 20px;
+    padding: 10px;
+    background-color: gold;
+    border: 1px solid black;
+
+}
+.g-col-6 {
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(81, 114, 114);
+}
+div a {
+    text-decoration-line: none;
+    color: blue;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    padding-left: 10px;
+    font-weight: bolder;
+}
+div a:hover{
+    font-size: 35px;
+}
